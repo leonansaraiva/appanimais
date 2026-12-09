@@ -1,0 +1,12 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'com.leonan.animais'
+    compileSdk 23
+    defaultConfig {
+        applicationId "com.leonan.animais"
+        minSdk 23
+        targetSdk 23
+        versionCode 1
+        versionName "1.0"
+    }
+}
